@@ -9,25 +9,25 @@
       
       
       
-        <link rel="prev" href="../%5BGET%5D%20Device%20Grouping/">
+        <link rel="prev" href="../../Power%20Quality/%5BGET%5D%20power%20factor/">
       
       
-        <link rel="next" href="../%5BPOST%5D%20Device%20Grouping/">
+        <link rel="next" href="../%5BGET%5D%20PV%20Summary/">
       
       
         
       
       
-      <link rel="icon" href="../../../assets/images/favicon.png">
+      <link rel="icon" href="../../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>[PATCH] Device Grouping - Envision Standard</title>
+        <title>[GET] Energy Distribution - Envision Standard</title>
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
       
       
 
@@ -46,11 +46,11 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/_mkdocstrings.css">
+      <link rel="stylesheet" href="../../assets/_mkdocstrings.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -68,7 +68,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingRequestDTO" class="md-skip">
+        <a href="#modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionRequestDTO" class="md-skip">
           Skip to content
         </a>
       
@@ -84,7 +84,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../../.." title="Envision Standard" class="md-header__button md-logo" aria-label="Envision Standard" data-md-component="logo">
+    <a href="../.." title="Envision Standard" class="md-header__button md-logo" aria-label="Envision Standard" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -104,7 +104,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              [PATCH] Device Grouping
+              [GET] Energy Distribution
             
           </span>
         </div>
@@ -182,7 +182,7 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../../.." title="Envision Standard" class="md-nav__button md-logo" aria-label="Envision Standard" data-md-component="logo">
+    <a href="../.." title="Envision Standard" class="md-nav__button md-logo" aria-label="Envision Standard" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -200,7 +200,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../.." class="md-nav__link">
+      <a href="../.." class="md-nav__link">
         
   
   
@@ -274,7 +274,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Core/BaseAuditDTO/" class="md-nav__link">
+      <a href="../../Core/BaseAuditDTO/" class="md-nav__link">
         
   
   
@@ -356,7 +356,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Embedded/%5BGET%5D%20targetDemand/" class="md-nav__link">
+      <a href="../../Embedded/%5BGET%5D%20targetDemand/" class="md-nav__link">
         
   
   
@@ -438,7 +438,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BDELETE%5D%20Cancel%20Site%20Project/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BDELETE%5D%20Cancel%20Site%20Project/" class="md-nav__link">
         
   
   
@@ -466,7 +466,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BDELETE%5D%20Site%20Measure/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BDELETE%5D%20Site%20Measure/" class="md-nav__link">
         
   
   
@@ -494,7 +494,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BGET%5D%20Categories/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BGET%5D%20Categories/" class="md-nav__link">
         
   
   
@@ -522,7 +522,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BGET%5D%20Project%20Types/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BGET%5D%20Project%20Types/" class="md-nav__link">
         
   
   
@@ -550,7 +550,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BGET%5D%20Site%20Measure/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BGET%5D%20Site%20Measure/" class="md-nav__link">
         
   
   
@@ -578,7 +578,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BGET%5D%20Site%20Meters/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BGET%5D%20Site%20Meters/" class="md-nav__link">
         
   
   
@@ -606,7 +606,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BGET%5D%20Site%20Project/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BGET%5D%20Site%20Project/" class="md-nav__link">
         
   
   
@@ -634,7 +634,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BPATCH%5D%20Update%20Site%20Measure/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BPATCH%5D%20Update%20Site%20Measure/" class="md-nav__link">
         
   
   
@@ -662,7 +662,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BPATCH%5D%20Update%20Site%20Project/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BPATCH%5D%20Update%20Site%20Project/" class="md-nav__link">
         
   
   
@@ -690,7 +690,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BPOST%5D%20Create%20Site%20Measure/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BPOST%5D%20Create%20Site%20Measure/" class="md-nav__link">
         
   
   
@@ -718,7 +718,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BPOST%5D%20Create%20Site%20Project/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BPOST%5D%20Create%20Site%20Project/" class="md-nav__link">
         
   
   
@@ -746,7 +746,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Energy%20Efficiency/%5BPOST%5D%20Measure%20Convert/" class="md-nav__link">
+      <a href="../../Energy%20Efficiency/%5BPOST%5D%20Measure%20Convert/" class="md-nav__link">
         
   
   
@@ -828,7 +828,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Graphing/%5BGET%5D%20charger/" class="md-nav__link">
+      <a href="../../Graphing/%5BGET%5D%20charger/" class="md-nav__link">
         
   
   
@@ -856,7 +856,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Graphing/%5BGET%5D%20consumption/" class="md-nav__link">
+      <a href="../../Graphing/%5BGET%5D%20consumption/" class="md-nav__link">
         
   
   
@@ -884,7 +884,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Graphing/%5BGET%5D%20generation/" class="md-nav__link">
+      <a href="../../Graphing/%5BGET%5D%20generation/" class="md-nav__link">
         
   
   
@@ -912,7 +912,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Graphing/%5BGET%5D%20irradiance/" class="md-nav__link">
+      <a href="../../Graphing/%5BGET%5D%20irradiance/" class="md-nav__link">
         
   
   
@@ -994,7 +994,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Monitoring/%5BGET%5D%20electricalParamsCsv/" class="md-nav__link">
+      <a href="../../Monitoring/%5BGET%5D%20electricalParamsCsv/" class="md-nav__link">
         
   
   
@@ -1022,7 +1022,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Monitoring/%5BGET%5D%20harmonicDistortionsCsv/" class="md-nav__link">
+      <a href="../../Monitoring/%5BGET%5D%20harmonicDistortionsCsv/" class="md-nav__link">
         
   
   
@@ -1050,7 +1050,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Monitoring/%5BGET%5D%20meterInfo/" class="md-nav__link">
+      <a href="../../Monitoring/%5BGET%5D%20meterInfo/" class="md-nav__link">
         
   
   
@@ -1132,7 +1132,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20harmonic%20days/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20harmonic%20days/" class="md-nav__link">
         
   
   
@@ -1160,7 +1160,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20harmonic%20peak/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20harmonic%20peak/" class="md-nav__link">
         
   
   
@@ -1188,7 +1188,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20harmonics%20graphing/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20harmonics%20graphing/" class="md-nav__link">
         
   
   
@@ -1216,7 +1216,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20issues/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20issues/" class="md-nav__link">
         
   
   
@@ -1244,7 +1244,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20meters/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20meters/" class="md-nav__link">
         
   
   
@@ -1272,7 +1272,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20metrics/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20metrics/" class="md-nav__link">
         
   
   
@@ -1300,7 +1300,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Power%20Quality/%5BGET%5D%20power%20factor/" class="md-nav__link">
+      <a href="../../Power%20Quality/%5BGET%5D%20power%20factor/" class="md-nav__link">
         
   
   
@@ -1355,7 +1355,7 @@
   <span class="md-ellipsis">
     
   
-    Site Area
+    Power System
   
 
     
@@ -1371,256 +1371,11 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Site Area
+    Power System
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../%5BDELETE%5D%20Site%20Area/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [DELETE] Site Area
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../%5BGET%5D%20Site%20Area/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] Site Area
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../%5BGET%5D%20Site%20Devices/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] Site Devices
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../%5BPATCH%5D%20Site%20Area/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [PATCH] Site Area
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../%5BPOST%5D%20Site%20Area/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [POST] Site Area
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_6" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_8_6" id="__nav_8_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_8_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Device Grouping
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BDELETE%5D%20Device%20Grouping/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [DELETE] Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20Device%20Grouping/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -1643,7 +1398,7 @@
   <span class="md-ellipsis">
     
   
-    [PATCH] Device Grouping
+    [GET] Energy Distribution
   
 
     
@@ -1661,7 +1416,7 @@
   <span class="md-ellipsis">
     
   
-    [PATCH] Device Grouping
+    [GET] Energy Distribution
   
 
     
@@ -1685,22 +1440,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingRequestDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionRequestDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        UpdateDeviceGroupingRequestDTO
+        GetEnergyDistributionRequestDTO
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="UpdateDeviceGroupingRequestDTO">
+    <nav class="md-nav" aria-label="GetEnergyDistributionRequestDTO">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        UpdateDeviceGroupingInputDTO
+        EnergyDistributionStatisticsDTO
       
     </span>
   </a>
@@ -1708,10 +1463,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        DeviceInputDTO
+        EnergyDistributionDataDTO
       
     </span>
   </a>
@@ -1720,6 +1475,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionResponseDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetEnergyDistributionResponseDTO
+      
+    </span>
+  </a>
   
 </li>
       
@@ -1750,14 +1516,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../%5BPOST%5D%20Device%20Grouping/" class="md-nav__link">
+      <a href="../%5BGET%5D%20PV%20Summary/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    [POST] Device Grouping
+    [GET] PV Summary
   
 
     
@@ -1771,9 +1537,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%5BGET%5D%20Power%20Flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [GET] Power Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1811,7 +1597,7 @@
   <span class="md-ellipsis">
     
   
-    Site Overview
+    Site Area
   
 
     
@@ -1827,7 +1613,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Site Overview
+    Site Area
   
 
           </label>
@@ -1840,14 +1626,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20area%20distribution/" class="md-nav__link">
+      <a href="../../Site%20Area/%5BDELETE%5D%20Site%20Area/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    [GET] area distribution
+    [DELETE] Site Area
   
 
     
@@ -1868,14 +1654,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20charger%20graph/" class="md-nav__link">
+      <a href="../../Site%20Area/%5BGET%5D%20Site%20Area/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    [GET] charger graph
+    [GET] Site Area
   
 
     
@@ -1896,14 +1682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20charger%20statistics/" class="md-nav__link">
+      <a href="../../Site%20Area/%5BGET%5D%20Site%20Devices/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    [GET] charger statistics
+    [GET] Site Devices
   
 
     
@@ -1924,14 +1710,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20consumption%20graph/" class="md-nav__link">
+      <a href="../../Site%20Area/%5BPATCH%5D%20Site%20Area/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    [GET] consumption graph
+    [PATCH] Site Area
   
 
     
@@ -1952,70 +1738,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20consumption%20statistics/" class="md-nav__link">
+      <a href="../../Site%20Area/%5BPOST%5D%20Site%20Area/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    [GET] consumption statistics
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20consumption%20summary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] consumption summary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../Site%20Overview/%5BGET%5D%20site%20areas/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] site areas
+    [POST] Site Area
   
 
     
@@ -2090,7 +1820,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Area%20Summary%20CSV/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Area%20Summary%20CSV/" class="md-nav__link">
         
   
   
@@ -2118,7 +1848,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Area%20Summary/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Area%20Summary/" class="md-nav__link">
         
   
   
@@ -2146,7 +1876,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Billing%20Periods/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Billing%20Periods/" class="md-nav__link">
         
   
   
@@ -2174,7 +1904,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Billing%20Settings/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Billing%20Settings/" class="md-nav__link">
         
   
   
@@ -2202,7 +1932,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Building%20Report/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Building%20Report/" class="md-nav__link">
         
   
   
@@ -2230,7 +1960,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Building%20Summary%20CSV/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Building%20Summary%20CSV/" class="md-nav__link">
         
   
   
@@ -2258,7 +1988,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Building%20Summary/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Building%20Summary/" class="md-nav__link">
         
   
   
@@ -2286,7 +2016,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BGET%5D%20Tenant%20Configuration/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BGET%5D%20Tenant%20Configuration/" class="md-nav__link">
         
   
   
@@ -2314,7 +2044,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Tenant%20Metering/%5BPUT%5D%20Billing%20Settings/" class="md-nav__link">
+      <a href="../../Tenant%20Metering/%5BPUT%5D%20Billing%20Settings/" class="md-nav__link">
         
   
   
@@ -2396,7 +2126,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../User/%5BGET%5D%20registeredSites/" class="md-nav__link">
+      <a href="../../User/%5BGET%5D%20registeredSites/" class="md-nav__link">
         
   
   
@@ -2424,7 +2154,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../User/%5BPOST%5D%20Login/" class="md-nav__link">
+      <a href="../../User/%5BPOST%5D%20Login/" class="md-nav__link">
         
   
   
@@ -2452,7 +2182,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../User/%5BPOST%5D%20siteImage/" class="md-nav__link">
+      <a href="../../User/%5BPOST%5D%20siteImage/" class="md-nav__link">
         
   
   
@@ -2505,22 +2235,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingRequestDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionRequestDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        UpdateDeviceGroupingRequestDTO
+        GetEnergyDistributionRequestDTO
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="UpdateDeviceGroupingRequestDTO">
+    <nav class="md-nav" aria-label="GetEnergyDistributionRequestDTO">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        UpdateDeviceGroupingInputDTO
+        EnergyDistributionStatisticsDTO
       
     </span>
   </a>
@@ -2528,10 +2258,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        DeviceInputDTO
+        EnergyDistributionDataDTO
       
     </span>
   </a>
@@ -2540,6 +2270,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionResponseDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetEnergyDistributionResponseDTO
+      
+    </span>
+  </a>
   
 </li>
       
@@ -2571,9 +2312,9 @@
 
 
 
-  <h1>[PATCH] Device Grouping</h1>
+  <h1>[GET] Energy Distribution</h1>
 
-<pre><code>/api/site/areas/device-groupings
+<pre><code>/api/power-systems/energy-distribution
 </code></pre>
 
 
@@ -2581,8 +2322,8 @@
 
 
 
-<h3 id="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingRequestDTO" class="doc doc-heading">
-            <code>UpdateDeviceGroupingRequestDTO</code>
+<h3 id="modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionRequestDTO" class="doc doc-heading">
+            <code>GetEnergyDistributionRequestDTO</code>
 
 
 </h3>
@@ -2605,28 +2346,13 @@
       </thead>
       <tbody>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingRequestDTO.site_area_id">site_area_id</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionRequestDTO.site_id">site_id</span></code></td>
             <td>
                   <code><span title="int">int</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>ID of the site area</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingRequestDTO.device_groupings">device_groupings</span></code></td>
-            <td>
-                  <code><span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="UpdateDeviceGroupingInputDTO (modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO)" href="#modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO">UpdateDeviceGroupingInputDTO</a>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>List[UpdateDeviceGroupingInputDTO] representing the complete desired set of Device
-Groups for this Site Area. Items with an <code>id</code> edit that existing Device Group; items without one
-create a new Device Group; any existing Device Group whose <code>id</code> is omitted from this list has its
-Devices unassigned (their <code>site_area_id</code> and <code>device_group_id</code> are cleared, so they become available
-again via <code>site_devices</code>) and is then soft-deleted</p>
+                <p>ID of the site.</p>
               </div>
             </td>
           </tr>
@@ -2666,8 +2392,8 @@ again via <code>site_devices</code>) and is then soft-deleted</p>
 
 
 
-<h4 id="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO" class="doc doc-heading">
-            <code>UpdateDeviceGroupingInputDTO</code>
+<h4 id="modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO" class="doc doc-heading">
+            <code>EnergyDistributionStatisticsDTO</code>
 
 
 </h4>
@@ -2690,49 +2416,35 @@ again via <code>site_devices</code>) and is then soft-deleted</p>
       </thead>
       <tbody>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO.id">id</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO.energy">energy</span></code></td>
             <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+                  <code><span title="float">float</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>id of an existing Device Group to edit. Omit to create a new Device Group instead</p>
+                <p>Energy (kWh) supplied by the source today.</p>
               </div>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO.name">name</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO.percentage">percentage</span></code></td>
             <td>
-                  <code><span title="str">str</span></code>
+                  <code><span title="float">float</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Name of the device group</p>
+                <p>Share (%) of the source in the total energy supplied.</p>
               </div>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO.grouping_type">grouping_type</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO.trend">trend</span></code></td>
             <td>
-                  <code><span title="modules.core.orm_templates.DeviceGroup.DeviceGroupTypeEnum">DeviceGroupTypeEnum</span></code>
+                  <code><span title="float">float</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Device type of the group (main_meter, sub_meter, equipment)</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.update_device_group.UpdateDeviceGroupingInputDTO.devices">devices</span></code></td>
-            <td>
-                  <code><span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="DeviceInputDTO (modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO)" href="#modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO">DeviceInputDTO</a>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>List[DeviceInputDTO] representing the complete desired set of Devices for this Device Group.
-When editing an existing group, this REPLACES the group's current devices - any Device currently
-attached but omitted here is detached and freed up (its <code>site_area_id</code> and <code>device_group_id</code> are
-cleared, so it becomes available again via <code>site_devices</code>)</p>
+                <p>Change in the share of the source (percentage points), positive or negative.</p>
               </div>
             </td>
           </tr>
@@ -2772,8 +2484,8 @@ cleared, so it becomes available again via <code>site_devices</code>)</p>
 
 
 
-<h4 id="modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO" class="doc doc-heading">
-            <code>DeviceInputDTO</code>
+<h4 id="modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO" class="doc doc-heading">
+            <code>EnergyDistributionDataDTO</code>
 
 
 </h4>
@@ -2796,24 +2508,127 @@ cleared, so it becomes available again via <code>site_devices</code>)</p>
       </thead>
       <tbody>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO.device_id">device_id</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO.solar">solar</span></code></td>
             <td>
-                  <code><span title="int">int</span></code>
+                  <code><a class="autorefs autorefs-internal" title="EnergyDistributionStatisticsDTO (modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO)" href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO">EnergyDistributionStatisticsDTO</a></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>ID of the device</p>
+                <p>Solar PV statistics.</p>
               </div>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_area.device_grouping.endpoints.create_device_group.DeviceInputDTO.device_name">device_name</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO.grid">grid</span></code></td>
             <td>
-                  <code><span title="str">str</span></code>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="EnergyDistributionStatisticsDTO (modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO)" href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO">EnergyDistributionStatisticsDTO</a>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Name of the device</p>
+                <p>Not yet implemented, always None.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO.bess">bess</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="EnergyDistributionStatisticsDTO (modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO)" href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionStatisticsDTO">EnergyDistributionStatisticsDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Not yet implemented, always None.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h3 id="modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionResponseDTO" class="doc doc-heading">
+            <code>GetEnergyDistributionResponseDTO</code>
+
+
+</h3>
+
+
+    <div class="doc doc-contents first">
+
+
+
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionResponseDTO.available">available</span></code></td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>False when the site has no solar meter.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionResponseDTO.distribution">distribution</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="EnergyDistributionDataDTO (modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO)" href="#modules.power_systems.endpoints.energy_distribution.EnergyDistributionDataDTO">EnergyDistributionDataDTO</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Energy split by source.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.energy_distribution.GetEnergyDistributionResponseDTO.self_sufficiency_ratio">self_sufficiency_ratio</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Percentage of the load met without grid. Not yet implemented (needs grid), always None.</p>
               </div>
             </td>
           </tr>
@@ -2849,24 +2664,10 @@ cleared, so it becomes available again via <code>site_devices</code>)</p>
 
 </div><h3 id="notes">Notes:</h3>
 <ul>
-<li>This endpoint has no response body, only a <code>status</code> on success.</li>
-<li>The client sends the complete desired set of Device Groups for the Site Area, including new and existing ones.</li>
-<li>Items with an <code>id</code> are existing Device Groups that are kept. Their <code>name</code>, <code>grouping_type</code> and <code>devices</code> are set
-  to the values sent, so unchanged values are simply re-applied.</li>
-<li>Items without an <code>id</code> create a new Device Group.</li>
-<li>Any existing Device Group whose <code>id</code> is omitted from <code>device_groupings</code> is soft-deleted (<code>deleted_at</code> is set).
-  Sending an empty <code>device_groupings</code> list therefore deletes every Device Group of the Site Area.</li>
-<li><code>devices</code> is the complete desired set of Devices for that group. A Device that was in the group but is omitted
-  here, or that belonged to a deleted group, is freed - its <code>site_area_id</code> and <code>device_group_id</code> are cleared, so it
-  shows up again in <code>[GET] Site Devices</code>.</li>
-<li>A Device moved to a different group (or into a new group) in the same request ends up in its new group.</li>
-<li>Each device's <code>device_name</code> renames that Device (its <code>name</code> column is overwritten), and its <code>site_area_id</code> is set
-  to the given <code>site_area_id</code>.</li>
-<li>A Device can only belong to one group: if the same <code>device_id</code> appears more than once in the request, it fails
-  with a 400 (<code>DEVICE_IN_MULTIPLE_GROUPS</code>).</li>
-<li>Fails with a 400 (<code>SITE_AREA_DOES_NOT_EXIST</code>) if the Site Area does not exist, (<code>DEVICE_GROUP_NOT_EXIST</code>) if an
-  <code>id</code> is not an active Device Group of that Site Area, or (<code>DEVICE_NOT_EXIST</code>) if any <code>device_id</code> does not exist.</li>
-<li>The request is all-or-nothing: all changes are committed together, so a failure changes nothing.</li>
+<li>Only solar is supported for now, so its share is always <code>100</code> and its <code>trend</code> is always <code>0</code>. <code>grid</code>, <code>bess</code> and
+  <code>self_sufficiency_ratio</code> are always <code>null</code> until they are supported.</li>
+<li><code>energy</code> is the solar energy generated today (PHT), summed over all solar meters of the site.</li>
+<li>When the site has no solar meter, <code>available</code> is <code>false</code> and the values are <code>0</code>.</li>
 </ul>
 
 
@@ -2917,10 +2718,10 @@ cleared, so it becomes available again via <code>site_devices</code>)</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>

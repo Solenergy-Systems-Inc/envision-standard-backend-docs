@@ -9,10 +9,10 @@
       
       
       
-        <link rel="prev" href="../%5BGET%5D%20consumption%20graph/">
+        <link rel="prev" href="../%5BGET%5D%20PV%20Summary/">
       
       
-        <link rel="next" href="../%5BGET%5D%20consumption%20summary/">
+        <link rel="next" href="../../Site%20Area/%5BDELETE%5D%20Site%20Area/">
       
       
         
@@ -23,7 +23,7 @@
     
     
       
-        <title>[GET] consumption statistics - Envision Standard</title>
+        <title>[GET] Power Flow - Envision Standard</title>
       
     
     
@@ -68,7 +68,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO" class="md-skip">
+        <a href="#modules.power_systems.endpoints.power_flow.GetPowerFlowRequestDTO" class="md-skip">
           Skip to content
         </a>
       
@@ -104,7 +104,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              [GET] consumption statistics
+              [GET] Power Flow
             
           </span>
         </div>
@@ -1332,6 +1332,261 @@
       
   
   
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Power System
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Power System
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%5BGET%5D%20Energy%20Distribution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [GET] Energy Distribution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%5BGET%5D%20PV%20Summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [GET] PV Summary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [GET] Power Flow
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [GET] Power Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.GetPowerFlowRequestDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetPowerFlowRequestDTO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="GetPowerFlowRequestDTO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerSourceDataDTO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerFlowComponentsDTO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerFlowSupplyLoadDTO
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetPowerFlowResponseDTO
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notes:
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
   
   
     
@@ -1343,10 +1598,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
             
   
   
@@ -1364,8 +1619,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1502,545 +1757,6 @@
     
   
     [POST] Site Area
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_6" >
-        
-          
-          <label class="md-nav__link" for="__nav_8_6" id="__nav_8_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Device Grouping
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Site%20Area/Device%20Grouping/%5BDELETE%5D%20Device%20Grouping/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [DELETE] Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Site%20Area/Device%20Grouping/%5BGET%5D%20Device%20Grouping/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Site%20Area/Device%20Grouping/%5BPATCH%5D%20Device%20Grouping/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [PATCH] Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Site%20Area/Device%20Grouping/%5BPOST%5D%20Device%20Grouping/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [POST] Device Grouping
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-    
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Site Overview
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Site Overview
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20area%20distribution/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] area distribution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20charger%20graph/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] charger graph
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20charger%20statistics/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] charger statistics
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20consumption%20graph/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] consumption graph
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] consumption statistics
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] consumption statistics
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        SiteOverviewStatisticsRequestDTO
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        SiteOverviewStatisticsResponseDTO
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#scope" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Scope
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#unassigned-devices" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Unassigned devices
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#calculation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Calculation
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#sample-request" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sample Request
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#sample-response" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sample Response
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20consumption%20summary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] consumption summary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%5BGET%5D%20site%20areas/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    [GET] site areas
   
 
     
@@ -2530,10 +2246,60 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO" class="md-nav__link">
+  <a href="#modules.power_systems.endpoints.power_flow.GetPowerFlowRequestDTO" class="md-nav__link">
     <span class="md-ellipsis">
       
-        SiteOverviewStatisticsRequestDTO
+        GetPowerFlowRequestDTO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="GetPowerFlowRequestDTO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerSourceDataDTO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerFlowComponentsDTO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerFlowSupplyLoadDTO
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetPowerFlowResponseDTO
       
     </span>
   </a>
@@ -2541,65 +2307,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO" class="md-nav__link">
+  <a href="#notes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        SiteOverviewStatisticsResponseDTO
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#scope" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Scope
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#unassigned-devices" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Unassigned devices
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#calculation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Calculation
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#sample-request" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sample Request
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#sample-response" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sample Response
+        Notes:
       
     </span>
   </a>
@@ -2623,7 +2334,9 @@
 
 
 
-<pre><code>/api/site-overview/statistics/consumption
+  <h1>[GET] Power Flow</h1>
+
+<pre><code>/api/power-systems/power-flow
 </code></pre>
 
 
@@ -2631,8 +2344,8 @@
 
 
 
-<h3 id="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO" class="doc doc-heading">
-            <code>SiteOverviewStatisticsRequestDTO</code>
+<h3 id="modules.power_systems.endpoints.power_flow.GetPowerFlowRequestDTO" class="doc doc-heading">
+            <code>GetPowerFlowRequestDTO</code>
 
 
 </h3>
@@ -2642,7 +2355,6 @@
 
 
 
-        <p>Shared by the consumption and charger statistics endpoints.</p>
 
 
 <p><span class="doc-section-title">Attributes:</span></p>
@@ -2656,57 +2368,13 @@
       </thead>
       <tbody>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO.site_id">site_id</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.power_flow.GetPowerFlowRequestDTO.site_id">site_id</span></code></td>
             <td>
                   <code><span title="int">int</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>site id as int</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO.area_id">area_id</span></code></td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>area_id as int</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO.grouping_id">grouping_id</span></code></td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>grouping id as int, if grouping_id is not None, area_id must not be None</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO.start_date">start_date</span></code></td>
-            <td>
-                  <code><span title="datetime.datetime">datetime</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>datetime ( yyyy-mm-dd hh:mm:ss ) this is pht time</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsRequestDTO.end_date">end_date</span></code></td>
-            <td>
-                  <code><span title="datetime.datetime">datetime</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>datetime ( yyyy-mm-dd hh:mm:ss ) this is pht time</p>
+                <p>ID of the site.</p>
               </div>
             </td>
           </tr>
@@ -2746,11 +2414,11 @@
 
 
 
-<h3 id="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO" class="doc doc-heading">
-            <code>SiteOverviewStatisticsResponseDTO</code>
+<h4 id="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO" class="doc doc-heading">
+            <code>PowerSourceDataDTO</code>
 
 
-</h3>
+</h4>
 
 
     <div class="doc doc-contents first">
@@ -2770,46 +2438,79 @@
       </thead>
       <tbody>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO.total_energy">total_energy</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.state">state</span></code></td>
             <td>
-                  <code><span title="modules.site_overview.services.dto_helper.Decimal_2DP">Decimal_2DP</span></code>
+                  <code><span title="modules.power_systems.endpoints.power_flow.PowerSourceStateEnum">PowerSourceStateEnum</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>total energy in the range, 2 decimal places, delivers as string</p>
+                <p>offline when no meter pushed data within the last 30 minutes, idle when the reading is 0, otherwise normal.</p>
               </div>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO.peak_demand">peak_demand</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.current_power">current_power</span></code></td>
             <td>
-                  <code><span title="modules.site_overview.services.dto_helper.Decimal_2DP">Decimal_2DP</span></code>
+                  <code><span title="float">float</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>highest demand in the range, 2 decimal places, delivers as string</p>
+                <p>Latest reading (kW) as reported. Negative means the component is drawing power.</p>
               </div>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO.latest_demand">latest_demand</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.peak_power">peak_power</span></code></td>
             <td>
-                  <code><span title="modules.site_overview.services.dto_helper.Decimal_2DP">Decimal_2DP</span></code>
+                  <code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>most recent demand in the range, 2 decimal places, delivers as string</p>
+                <p>Highest reading (kW) of the component recorded this month. None when there is no reading this month.</p>
               </div>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="modules.site_overview.dtos.site_overview_statistics_dto.SiteOverviewStatisticsResponseDTO.load_factor">load_factor</span></code></td>
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.soc">soc</span></code></td>
             <td>
-                  <code><span title="modules.site_overview.services.dto_helper.Decimal_2DP">Decimal_2DP</span></code>
+                  <code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>load factor of the range, 2 decimal places, delivers as string</p>
+                <p>State of charge (%), BESS only.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.loading">loading</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Loading (%), genset only.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.active_chargers">active_chargers</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Number of chargers currently drawing power, EVCS only.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerSourceDataDTO.total_chargers">total_chargers</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Number of chargers of the site, EVCS only.</p>
               </div>
             </td>
           </tr>
@@ -2843,69 +2544,329 @@
 
     </div>
 
-</div><p>start_date and end_date are required to have time values on them, appending <code>00:00:00</code>
-at the start and <code>23:59:59</code> at the end would ensure a proper start and end date</p>
-<p>The same request and response are used by the <a href="../%5BGET%5D%20charger%20statistics/">charger statistics</a>.</p>
-<h3 id="scope">Scope</h3>
-<p>The statistics are for the devices of the requested scope</p>
-<table>
-<thead>
-<tr>
-<th>Passed</th>
-<th>Scope</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>site_id</code></td>
-<td>the whole site</td>
-</tr>
-<tr>
-<td><code>site_id</code>, <code>area_id</code></td>
-<td>one site area</td>
-</tr>
-<tr>
-<td><code>site_id</code>, <code>area_id</code>, <code>grouping_id</code></td>
-<td>one device group</td>
-</tr>
-</tbody>
-</table>
-<p><code>grouping_id</code> requires <code>area_id</code>, passing it alone is a validation error.
-If the area does not belong to the site, or the group does not belong to the area, an error is raised
-instead of returning zeroes.</p>
-<h3 id="unassigned-devices">Unassigned devices</h3>
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h4 id="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO" class="doc doc-heading">
+            <code>PowerFlowComponentsDTO</code>
+
+
+</h4>
+
+
+    <div class="doc doc-contents first">
+
+
+
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO.grid">grid</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="PowerSourceDataDTO (modules.power_systems.endpoints.power_flow.PowerSourceDataDTO)" href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO">PowerSourceDataDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Not yet implemented, always None.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO.solar">solar</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="PowerSourceDataDTO (modules.power_systems.endpoints.power_flow.PowerSourceDataDTO)" href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO">PowerSourceDataDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Solar PV. None when the site has no solar meter.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO.bess">bess</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="PowerSourceDataDTO (modules.power_systems.endpoints.power_flow.PowerSourceDataDTO)" href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO">PowerSourceDataDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Not yet implemented, always None.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO.genset">genset</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="PowerSourceDataDTO (modules.power_systems.endpoints.power_flow.PowerSourceDataDTO)" href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO">PowerSourceDataDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Not yet implemented, always None.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO.building">building</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="PowerSourceDataDTO (modules.power_systems.endpoints.power_flow.PowerSourceDataDTO)" href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO">PowerSourceDataDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Building consumption. None when the site has no consumption meter.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO.evcs">evcs</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="PowerSourceDataDTO (modules.power_systems.endpoints.power_flow.PowerSourceDataDTO)" href="#modules.power_systems.endpoints.power_flow.PowerSourceDataDTO">PowerSourceDataDTO</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>EV charging stations. None when the site has no charger.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h4 id="modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO" class="doc doc-heading">
+            <code>PowerFlowSupplyLoadDTO</code>
+
+
+</h4>
+
+
+    <div class="doc doc-contents first">
+
+
+
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO.components">components</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="PowerFlowComponentsDTO (modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO)" href="#modules.power_systems.endpoints.power_flow.PowerFlowComponentsDTO">PowerFlowComponentsDTO</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Reading of each component.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO.total_power">total_power</span></code></td>
+            <td>
+                  <code><span title="float">float</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Sum (kW) of the current power of the components.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h3 id="modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO" class="doc doc-heading">
+            <code>GetPowerFlowResponseDTO</code>
+
+
+</h3>
+
+
+    <div class="doc doc-contents first">
+
+
+
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO.available">available</span></code></td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>False when the site has no solar, consumption or charger meter.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO.last_updated">last_updated</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Time of the latest reading (PHT), formatted as 12:04:33 PM. None when there is no recent reading.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO.supply">supply</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="PowerFlowSupplyLoadDTO (modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO)" href="#modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO">PowerFlowSupplyLoadDTO</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Supply components. Only solar is supported for now.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="modules.power_systems.endpoints.power_flow.GetPowerFlowResponseDTO.load">load</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="PowerFlowSupplyLoadDTO (modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO)" href="#modules.power_systems.endpoints.power_flow.PowerFlowSupplyLoadDTO">PowerFlowSupplyLoadDTO</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Load components. Building and EVCS.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h3 id="notes">Notes:</h3>
 <ul>
-<li><strong>Site scope</strong> includes every consumption device of the site. Devices with no site area, or under a soft-deleted
-  one, are part of the statistics.</li>
-<li><strong>Site area scope</strong> includes the devices of the area that have no device group, or sit under a soft-deleted one.
-  They count in the statistics.</li>
-<li><strong>Device group scope</strong> only includes the devices of the group.</li>
+<li>Only solar is supported on the supply side for now, and only building and EVCS on the load side. The other
+  components are always <code>null</code>.</li>
+<li><code>state</code> is <code>offline</code> when the meters did not push data within the last 30 minutes, <code>idle</code> when the reading is <code>0</code>,
+  otherwise <code>normal</code>.</li>
+<li><code>current_power</code> is the sum of the latest reading of each meter. Negative values are returned as is, which means the
+  component is drawing power.</li>
+<li><code>peak_power</code> (solar only) is the highest total solar power recorded since the 1st of the month, with the meters
+  summed per reading time. It is <code>null</code> when there is no reading this month.</li>
+<li><code>last_updated</code> is the time of the latest reading in PHT, formatted as <code>12:04:33 PM</code>.</li>
+<li>Charger readings are stored in UTC and are converted to PHT. <code>active_chargers</code> is the number of chargers
+  currently drawing power.</li>
 </ul>
-<p>There is no way to request the unassigned devices on their own, but their usage can be seen on the
-<a href="../%5BGET%5D%20area%20distribution/">area distribution</a>.</p>
-<h3 id="calculation">Calculation</h3>
-<ul>
-<li>The statistics are always taken from the <strong>line graph</strong>, since demand is power.</li>
-<li><code>peak_demand</code> is the peak of the day when the range is a single day, otherwise the peak of the whole range.</li>
-<li><code>latest_demand</code> is the latest power reading of the scope.</li>
-<li>All values are <code>0</code> when there is nothing to report in the range.</li>
-<li>Values are delivered as <strong>strings</strong> with 2 decimal places, e.g. <code>"847439.51"</code>, parse them on the frontend.</li>
-</ul>
-<h1 id="sample-request">Sample Request</h1>
-<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"site_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">56</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-03-01 00:00:00"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-03-31 23:59:59"</span>
-<span class="w">  </span><span class="p">}</span>
-</code></pre></div>
-<h1 id="sample-response">Sample Response</h1>
-<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"total_energy"</span><span class="p">:</span><span class="w"> </span><span class="s2">"847439.51"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"peak_demand"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1876.77"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"latest_demand"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1575.81"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"load_factor"</span><span class="p">:</span><span class="w"> </span><span class="s2">"57.73"</span>
-<span class="w">  </span><span class="p">}</span>
-</code></pre></div>
 
 
 
